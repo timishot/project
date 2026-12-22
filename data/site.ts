@@ -49,6 +49,16 @@ export const projects: Project[] = [
     tint: "#ffd0ae",
   },
   {
+    name: "EventUp",
+    summary:
+      "What's on in one night, from sunset to sunrise. Scroll and the light changes hour by hour. Guests can join, vote in live polls and ask the host questions.",
+    builtWith: "Next.js, TypeScript and SQLite",
+    image: "/work/eventup.webp",
+    imageAlt: "EventUp home page with the words What's on, from sunset to sunrise over an orange sky and city rooftops",
+    link: "https://eventup-frontend.vercel.app",
+    tint: "#cdc8f0",
+  },
+  {
     name: "Rotak",
     summary:
       "The website of a ship agency in Port Harcourt, with a private back office for making invoices and delivery notes.",
