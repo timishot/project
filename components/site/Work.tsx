@@ -95,7 +95,7 @@ export default function Work() {
       <div className="work-pin">
         <div className="work-track">
           <div className="work-intro">
-            <h2>Five things I&apos;ve built, hung out to dry</h2>
+            <h2>Six things I&apos;ve built, hung out to dry</h2>
           </div>
           {projects.map((project, i) => (
             <article className="work-item" key={project.name}>

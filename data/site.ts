@@ -29,6 +29,16 @@ export const projects: Project[] = [
     tint: "#bcd3f2",
   },
   {
+    name: "X Smarter",
+    summary:
+      "A learning site for secondary school students, with lessons, timed drills and a library. I built it with a team, working mostly on the student pages.",
+    builtWith: "Next.js, TypeScript and React Query",
+    image: "/work/x-smarter.webp",
+    imageAlt: "X Smarter home page with the headline Get smarter, one question at a time, beside a maths question to try",
+    link: "https://creativelearningsystem.com/",
+    tint: "#f6e6c8",
+  },
+  {
     name: "B-Point",
     summary:
       "A bookshop you browse by the shelf. Every spine takes its colour from its cover, and picking one pulls the book out and turns it to face you.",
@@ -61,12 +71,12 @@ export const projects: Project[] = [
   {
     name: "Tpromptopia",
     summary:
-      "A place to share AI prompts, and to search what other people have posted by tag, username or text.",
-    builtWith: "Next.js, MongoDB and Tailwind CSS",
-    image: "/work/tpromptopia.webp",
-    imageAlt: "Tpromptopia home page with the headline Discover and share AI-powered prompts",
+      "AI prompts written as sentences with gaps. Fill in your own words, then copy the prompt or open it in an AI chat.",
+    builtWith: "Next.js, TypeScript and MongoDB",
+    image: "/work/tpromptopia-prompts.webp",
+    imageAlt: "Tpromptopia showing a prompt for a wedding toast in large green letters on yellow, with white gaps to fill in",
     link: "https://tpromptopia.vercel.app/",
-    tint: "#ffdf9e",
+    tint: "#cfe8d2",
   },
 ];
 
