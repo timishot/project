@@ -27,6 +27,8 @@ Sentry.init({
     }),
     Sentry.feedbackIntegration({
       colorScheme: "system",
+      // Keep the floating "Report a Bug" button off the portfolio.
+      autoInject: false,
     }),
   ],
 });

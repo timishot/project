@@ -1,27 +1,23 @@
-import Approach from "@/components/Approach";
-import Clients from "@/components/Clients";
-import Experience from "@/components/Experience";
-import Footer from "@/components/Footer";
-import Grid from "@/components/Grid";
-import { Hero } from "@/components/Hero";
-import RecentProjects from "@/components/RecentProjects";
-import { FloatingNav } from "@/components/ui/floating-navbar";
-import { navItems } from "@/data";
-import { FaHome } from "react-icons/fa";
-
+import About from "@/components/site/About";
+import Contact from "@/components/site/Contact";
+import Hero from "@/components/site/Hero";
+import Nav from "@/components/site/Nav";
+import Process from "@/components/site/Process";
+import SmoothScroll from "@/components/site/SmoothScroll";
+import Work from "@/components/site/Work";
 
 export default function Home() {
   return (
-    <main className="relative bg-black-100 flex justify-center items-center flex-col  mx-auto sm:px-10 px-5 overflow-clip">
-      <div className="max-w-7xl w-full">
-        <FloatingNav navItems={navItems}/>
+    <>
+      <SmoothScroll />
+      <Nav />
+      <main>
         <Hero />
-        <Grid />
-        <RecentProjects />
-        <Approach />
-        <Footer />
-      </div>
-    </main>
+        <About />
+        <Work />
+        <Process />
+        <Contact />
+      </main>
+    </>
   );
 }
-  

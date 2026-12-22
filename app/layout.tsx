@@ -1,32 +1,28 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Anybody, Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/components/theme-provider"
 
-const inter = Inter({ subsets: ["latin"] });
+const display = Anybody({
+  subsets: ["latin"],
+  axes: ["wdth"],
+  variable: "--font-display",
+});
+const body = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  title: "Timishot Portfolio",
-  description: "Mordern & Minimalist Portfolio"  ,
+  title: "Timilehin Adeniran, software engineer",
+  description:
+    "Timilehin Adeniran is a software engineer in Nigeria who builds web apps with React, Next.js, Python and Django.",
 };
+
+export const viewport: Viewport = { themeColor: "#16206b" };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
-        <ThemeProvider
-              attribute="class"
-              defaultTheme="dark"
-              enableSystem
-              disableTransitionOnChange
-            >
-              {children}
-            </ThemeProvider>
-      </body>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }
