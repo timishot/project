@@ -1,13 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Anybody, Hanken_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const display = Anybody({
-  subsets: ["latin"],
-  axes: ["wdth"],
+// Kept in the project: builds fail at random when Google changes its font links.
+const display = localFont({
+  src: "./fonts/Anybody.woff2",
+  weight: "100 900",
+  declarations: [{ prop: "font-stretch", value: "50% 150%" }],
   variable: "--font-display",
 });
-const body = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-body" });
+const body = localFont({
+  src: "./fonts/HankenGrotesk.woff2",
+  weight: "100 900",
+  variable: "--font-body",
+});
 
 export const metadata: Metadata = {
   title: "Timilehin Adeniran, software engineer",
