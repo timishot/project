@@ -50,11 +50,13 @@ export const projects: Project[] = [
   },
   {
     name: "Cara",
-    summary: "A clothing store with a shop, a blog and a shopping cart.",
+    summary:
+      "A clothes shop with one rail, hung from the quietest shirt to the loudest. It also puts outfits together and tells you why they work.",
+    builtWith: "Next.js and TypeScript",
     image: "/work/cara.webp",
-    imageAlt: "Cara home page with a model in a striped jacket",
+    imageAlt: "Cara home page with patterned shirts on a clothes rail above the words How loud today?",
     link: "https://e-commerce-eight-eta-47.vercel.app",
-    tint: "#cfd2f3",
+    tint: "#f2c9ea",
   },
   {
     name: "Tpromptopia",
