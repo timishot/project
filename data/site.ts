@@ -1,7 +1,9 @@
+import type { MotifName } from "@/components/site/Adire";
+
 export const person = {
   firstName: "Timilehin",
   lastName: "Adeniran",
-  email: "timishotdotcom@gmail.com",
+  email: "timidotcom58@gmail.com",
   github: "https://github.com/timishot",
 };
 
@@ -90,17 +92,60 @@ export const projects: Project[] = [
   },
 ];
 
+export type Skill = {
+  name: string;
+  text: string;
+  tools?: string;
+  links: { label: string; href: string }[];
+  pattern: [MotifName, MotifName];
+};
+
+export const skills: Skill[] = [
+  {
+    name: "Screens",
+    text: "The pages people use. They work on a small phone as well as a laptop, and things move when it helps you follow what's going on.",
+    tools: "React, Next.js, TypeScript and GSAP",
+    links: [
+      { label: "Visit B-Point", href: "https://b-point.vercel.app" },
+      { label: "Visit Cara", href: "https://e-commerce-eight-eta-47.vercel.app" },
+    ],
+    pattern: ["sun", "leaves"],
+  },
+  {
+    name: "Servers",
+    text: "The part you don't see. It keeps accounts, bookings, chat and payments in order, on a database I design to fit the job.",
+    tools: "NestJS, Node.js, PostgreSQL, MongoDB and SQLite",
+    links: [
+      { label: "Visit Tu Casa", href: "https://tu-casa-frontend-ui.vercel.app/" },
+      { label: "Visit EventUp", href: "https://eventup-frontend.vercel.app" },
+    ],
+    pattern: ["diamonds", "rings"],
+  },
+  {
+    name: "People",
+    text: "You talk to me, the person writing the code. I live in Nigeria and work with clients in any time zone, on my own or in a team like the one behind X Smarter.",
+    links: [{ label: "Get in touch", href: "#contact" }],
+    pattern: ["dots", "chevrons"],
+  },
+];
+
 export const steps = [
   {
     name: "Plan",
-    text: "We agree what the site is for, who it serves and what it needs to do. Then we settle the structure, navigation and content.",
+    text: "We agree what the site is for and who will use it. Nothing gets built until that's clear.",
+    you: "The idea, who it's for, and a few sites you like.",
+    me: "A list of pages, how they connect, and what to build first.",
   },
   {
     name: "Build",
-    text: "I write the code and update you at every step, so you can see it taking shape and change direction early.",
+    text: "I write the code and show you each part as it's ready, so changing your mind early costs little.",
+    you: "A look at each part, and an honest opinion.",
+    me: "Working pages you can open on your own phone.",
   },
   {
     name: "Launch",
-    text: "We check it together on phones and laptops, fix what's left, and put it live.",
+    text: "We check it together on phones and laptops, fix what's left and put it live.",
+    you: "One last look, then your yes.",
+    me: "The final fixes, then a site anyone can visit.",
   },
 ];

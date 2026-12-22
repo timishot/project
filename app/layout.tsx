@@ -18,7 +18,7 @@ const body = localFont({
 export const metadata: Metadata = {
   title: "Timilehin Adeniran, software engineer",
   description:
-    "Timilehin Adeniran is a software engineer in Nigeria who builds web apps with React, Next.js, Python and Django.",
+    "Timilehin Adeniran is a software engineer in Nigeria who builds web apps with React, Next.js, NestJS and PostgreSQL.",
 };
 
 export const viewport: Viewport = { themeColor: "#16206b" };

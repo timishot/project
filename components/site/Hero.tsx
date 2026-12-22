@@ -27,7 +27,7 @@ export default function Hero() {
         <div className="hero-foot">
           <p>
             Software engineer in Nigeria. I build web apps with React, Next.js
-            and Django.
+            and NestJS.
           </p>
           <a className="button" href="#work">
             See my work

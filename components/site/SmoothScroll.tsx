@@ -38,10 +38,10 @@ export default function SmoothScroll() {
     document.addEventListener("click", onClick);
 
     // Keyboard focus moves the page through Lenis, so the two never fight.
-    // Work handles its own links because they sit on a sideways track.
+    // Work and the skills pile move the page for their own links.
     const onFocus = (e: FocusEvent) => {
       const target = e.target as HTMLElement;
-      if (!target.matches(":focus-visible") || target.matches("section") || target.closest(".work, .nav")) return;
+      if (!target.matches(":focus-visible") || target.matches("section") || target.closest(".work, .pile, .nav")) return;
       const { top, height } = target.getBoundingClientRect();
       if (top > 90 && top + height < window.innerHeight) {
         lenis.scrollTo(window.scrollY, { immediate: true });

@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import { useGSAP } from "@gsap/react";
+import Skills from "./Skills";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText);
 
@@ -42,25 +43,22 @@ export default function About() {
     <section className="about" id="about" ref={root}>
       <h2 className="sr-only">About me</h2>
       <p className="about-text">
-        I like the whole job, from the first sketch of a screen to the Python
-        that answers it. Right now I&apos;m building Tu Casa, so students can
-        find a place to live near campus and talk straight to the person
-        renting it.
+        I&apos;m Timilehin. I build whole web apps: the screens people tap, the
+        server that answers them and the database that remembers.
       </p>
-      <dl className="about-tools">
-        <div>
-          <dt>What you see</dt>
-          <dd>React, Next.js, TypeScript, JavaScript</dd>
-        </div>
-        <div>
-          <dt>What runs behind it</dt>
-          <dd>Python, Django</dd>
-        </div>
-        <div>
-          <dt>Where I work</dt>
-          <dd>Nigeria, with clients in any time zone</dd>
-        </div>
-      </dl>
+      <div className="about-more">
+        <p>
+          Right now I&apos;m building Tu Casa, so students can find a place to
+          live near campus and talk straight to the person renting it. I write
+          both halves of it, the site and the server.
+        </p>
+        <p>
+          I&apos;ve been building for the web since 2022, and I like to give
+          every site an idea of its own. One is a bookshop you browse by the
+          spine. Another is a clothes rail that runs from quiet to loud.
+        </p>
+      </div>
+      <Skills />
     </section>
   );
 }

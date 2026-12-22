@@ -228,7 +228,7 @@ section:focus {
 /* About */
 
 .about {
-  padding: clamp(7rem, 22vh, 14rem) var(--gutter) clamp(6rem, 18vh, 11rem);
+  padding: clamp(7rem, 22vh, 14rem) var(--gutter) 0;
 }
 
 .about-text {
@@ -240,25 +240,122 @@ section:focus {
   letter-spacing: -0.02em;
 }
 
-.about-tools {
+.about-more {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 2rem 3rem;
-  margin-top: clamp(3.5rem, 10vh, 7rem);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1.5rem 3rem;
+  max-width: 62rem;
+  margin-top: clamp(2.5rem, 7vh, 4.5rem);
+  font-size: clamp(1.125rem, 1rem + 0.45vw, 1.4rem);
 }
 
-.about-tools dt {
+.about-more p {
+  max-width: 44ch;
+}
+
+/* Skills: folded cloths that stack into a pile, each leaving its edge showing */
+
+.pile {
+  --edge: 4.25rem;
+  --open: 23rem;
+  margin: clamp(5rem, 14vh, 9rem) calc(var(--gutter) * -1) 0;
+}
+
+.fold {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 4.5rem;
+  /* The lower cloths are longer, so the whole pile lets go at once. */
+  min-height: calc(var(--open) + (2 - var(--i)) * var(--edge));
+}
+
+.fold-1 {
+  background: var(--cloth);
+  color: var(--white);
+}
+
+.fold-2 {
+  background: var(--dye);
+  color: var(--white);
+}
+
+.fold-3 {
+  background: var(--turmeric);
+  color: var(--dye);
+}
+
+.fold-3 :focus-visible {
+  outline-color: var(--dye);
+}
+
+.fold-text {
+  padding: 0 1.25rem 1.75rem var(--gutter);
+}
+
+.fold h3 {
+  display: flex;
+  align-items: center;
+  height: var(--edge);
+  font-size: clamp(2.25rem, 1rem + 5vw, 5rem);
+}
+
+.fold-lead {
+  max-width: 34ch;
+  margin-top: 0.75rem;
+  font-size: clamp(1.125rem, 0.85rem + 1.2vw, 1.95rem);
+  line-height: 1.35;
+}
+
+.fold-tools {
+  max-width: 34ch;
+  margin-top: 1.1rem;
   font-weight: 700;
 }
 
-.about-tools dd {
-  max-width: 26ch;
-  color: #3c4785;
+.fold-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.75rem;
+  margin-top: 0.75rem;
+}
+
+.adire-strip {
+  width: 100%;
+  height: 100%;
+  border-left: 2px dashed currentColor;
+}
+
+.fold-1 .adire-strip,
+.fold-2 .adire-strip {
+  color: #dfe7f8;
+}
+
+@media (min-width: 900px) {
+  .pile {
+    --edge: 6.5rem;
+    --open: max(27rem, 56vh);
+  }
+
+  .fold {
+    grid-template-columns: minmax(0, 1fr) 38vw;
+  }
+
+  .fold-lead {
+    margin-top: 1.25rem;
+  }
+}
+
+@media (min-height: 660px) {
+  .fold {
+    position: sticky;
+    top: calc(4.75rem + var(--i) * var(--edge));
+  }
 }
 
 /* Work */
 
 .work {
+  padding-top: clamp(5rem, 14vh, 9rem);
   overflow-x: clip;
   background: var(--paper);
   transition: background-color 0.7s;
@@ -420,57 +517,153 @@ section:focus {
   }
 }
 
-/* Process */
+/* Process: one cloth is stitched, dyed and hung out beside the three steps */
 
 .process {
-  padding: clamp(6rem, 20vh, 12rem) var(--gutter) clamp(7rem, 22vh, 13rem);
-  background: var(--white);
+  padding: clamp(6rem, 20vh, 12rem) var(--gutter) clamp(5rem, 14vh, 9rem);
+  overflow-x: clip;
+  background: var(--paper);
 }
 
-.process-steps {
-  position: relative;
-  margin-top: clamp(3rem, 9vh, 6rem);
+.process-cloth svg {
+  width: 100%;
+  overflow: visible;
 }
 
-.process-thread {
-  position: absolute;
-  background: var(--turmeric);
-  transform-origin: 0 0;
+.cloth-plain {
+  fill: var(--white);
+}
+
+.cloth-stitches {
+  color: var(--cloth);
+}
+
+/* The same motifs, sewn as a line of running stitch */
+.cloth-stitches .tile * {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.1;
+  stroke-dasharray: 3.2 2.4;
+}
+
+.cloth-dyed {
+  color: #dfe7f8;
+}
+
+.cloth-dyed > rect {
+  fill: var(--cloth);
+}
+
+.cloth-wet {
+  fill: none;
+  stroke: var(--dye);
+  stroke-width: 9;
+}
+
+.cloth-rope {
+  fill: none;
+  stroke: var(--dye);
+  stroke-width: 2.5;
+  stroke-dasharray: 1;
+}
+
+.cloth-nail {
+  fill: var(--dye);
+}
+
+.cloth-peg {
+  fill: var(--turmeric);
 }
 
 .process h3 {
-  font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.75rem);
+  font-size: clamp(2.5rem, 1.4rem + 4.2vw, 5.5rem);
 }
 
-.process li p {
-  max-width: 34ch;
-  margin-top: 0.9rem;
+.step-text {
+  max-width: 30ch;
+  margin-top: 1rem;
+  font-size: clamp(1.2rem, 1rem + 0.8vw, 1.7rem);
+  line-height: 1.35;
+}
+
+.process dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem 2rem;
+  max-width: 36rem;
+  margin-top: 1.75rem;
+}
+
+.process dt {
+  font-weight: 700;
+}
+
+.process dd {
+  max-width: 28ch;
 }
 
 @media (max-width: 899px) {
-  .process-thread {
-    inset: 0 auto 0 0;
-    width: 4px;
+  .process-cloth {
+    padding: 5rem 0 1.25rem;
+    background: var(--paper);
+  }
+
+  .process-cloth svg {
+    width: min(58vw, 30svh);
+    margin-inline: auto;
   }
 
   .process ol {
     display: grid;
-    gap: 3rem;
-    padding-left: 1.75rem;
+    gap: clamp(4rem, 14vh, 7rem);
+    padding-top: 1.5rem;
+  }
+
+  @media (min-height: 600px) {
+    .process-cloth {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
   }
 }
 
 @media (min-width: 900px) {
-  .process-thread {
-    inset: 0 0 auto;
-    height: 4px;
+  .process-steps {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 6vw;
   }
 
   .process ol {
+    order: -1;
+  }
+
+  .process li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: max(32rem, 82vh);
+  }
+
+  .process-cloth {
+    --size: min(100%, 68vh);
+    position: sticky;
+    top: 0;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 3rem;
-    padding-top: 2rem;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .process-cloth svg {
+    width: var(--size);
+    margin-inline: auto;
+  }
+}
+
+@media (min-width: 900px) and (prefers-reduced-motion: reduce) {
+  .process li {
+    min-height: 26rem;
   }
 }
 
