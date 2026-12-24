@@ -149,6 +149,14 @@ section:focus {
   }
 }
 
+@media (max-width: 350px) {
+  .nav-tag a,
+  .nav-name {
+    padding-inline: 0.5rem;
+    font-size: 0.9375rem;
+  }
+}
+
 /* Dyed cloth */
 
 .dyed-cloth {
@@ -178,7 +186,7 @@ section:focus {
 }
 
 .hero h1 {
-  font-size: min(15.8cqi, 23svh);
+  font-size: min(15.8cqi, 21.5svh);
   line-height: 0.86;
   letter-spacing: -0.035em;
 }
@@ -206,17 +214,46 @@ section:focus {
 .hero-foot {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 1.25rem 3rem;
   margin-top: clamp(1rem, 3vh, 2rem);
   animation: fade-in 1s 1.9s backwards;
 }
 
-.hero-foot p {
-  max-width: 32ch;
-  font-size: clamp(1.125rem, 1rem + 0.7vw, 1.6rem);
-  line-height: 1.35;
+.hero-intro {
+  flex: 1 1 20rem;
+  max-width: 46rem;
+}
+
+.hero-lead {
+  max-width: 24em;
+  font-family: var(--display);
+  font-size: clamp(1.3rem, 1rem + 1.3vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.hero-lead + p {
+  max-width: 58ch;
+  margin-top: 0.75rem;
+  text-wrap: pretty;
+}
+
+/* A phone on its side: keep the name clear of the nav */
+@media (max-height: 480px) {
+  .hero-text {
+    padding-top: 5.5rem;
+  }
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
 }
 
 @keyframes fade-in {

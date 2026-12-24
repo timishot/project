@@ -23,10 +23,10 @@ export const projects: Project[] = [
   {
     name: "Tu Casa",
     summary:
-      "A rental platform for students in Nigeria. Landlords and agents have their ID checked, and tenants search, chat, book and pay in one place.",
+      "A place for anyone in Nigeria to rent a home. Landlords and agents have their ID checked, and tenants search, chat, book and pay in one place.",
     builtWith: "Next.js, NestJS and TypeScript",
     image: "/work/tu-casa.webp",
-    imageAlt: "Tu Casa home page following a student called Ada as she rents a flat near FUTA",
+    imageAlt: "Tu Casa home page following Ada from her first search to the keys of a flat in Akure",
     link: "https://tu-casa-frontend-ui.vercel.app/",
     tint: "#bcd3f2",
   },

@@ -48,9 +48,9 @@ export default function About() {
       </p>
       <div className="about-more">
         <p>
-          Right now I&apos;m building Tu Casa, so students can find a place to
-          live near campus and talk straight to the person renting it. I write
-          both halves of it, the site and the server.
+          Right now I&apos;m building Tu Casa, so anyone in Nigeria can find a
+          place to live and talk straight to the person renting it out. I
+          write both halves of it, the site and the server.
         </p>
         <p>
           I&apos;ve been building for the web since 2022, and I like to give

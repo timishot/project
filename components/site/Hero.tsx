@@ -25,13 +25,26 @@ export default function Hero() {
           </span>
         </h1>
         <div className="hero-foot">
-          <p>
-            Software engineer in Nigeria. I build web apps with React, Next.js
-            and NestJS.
-          </p>
-          <a className="button" href="#work">
-            See my work
-          </a>
+          <div className="hero-intro">
+            <p className="hero-lead">
+              I turn ideas into working web apps, from the first sketch to the
+              live site.
+            </p>
+            <p>
+              I&apos;m a software engineer in Nigeria. So far I&apos;ve built a
+              site where people rent homes, the back office where a ship agency
+              makes its invoices, and a night out you can scroll hour by hour.
+              I work in React, Next.js and NestJS.
+            </p>
+          </div>
+          <div className="hero-links">
+            <a className="button" href="#work">
+              See my work
+            </a>
+            <a className="text-link" href="#contact">
+              Get in touch
+            </a>
+          </div>
         </div>
       </div>
     </section>
